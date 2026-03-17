@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://LUKASOFERTAS-NET.github.io/OFERTAS/sitemap.xml
